@@ -29,9 +29,3 @@ jobs:
         run: pytest -v
 
 
-#feature commit 1
-#feature commit 2
-#stage commit 1
-#stage commit 2
-#fast forward 1
-#fast forward 2
