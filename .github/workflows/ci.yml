@@ -7,7 +7,7 @@ on:
       - stage
   
 jobs:
-#hello world chandu
+
   test:
 
     runs-on: ubuntu-latest
@@ -27,5 +27,3 @@ jobs:
 
       - name: Run Tests
         run: pytest -v
-
-#hello world how are you
