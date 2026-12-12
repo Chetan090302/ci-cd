@@ -1,18 +1,18 @@
 name: Python CI/CD
-#hello world
+
 on:
   push:
     branches:
       - main
       - stage
       - feature1
-  
-jobs:
 
+jobs:
+  
   test:
 
     runs-on: ubuntu-latest
-
+    
     steps:
       - name: Checkout Code
         uses: actions/checkout@v4
