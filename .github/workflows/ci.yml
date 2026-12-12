@@ -2,7 +2,9 @@ name: Python CI/CD
 #hello world
 on:
   push:
-    branches: [main]
+    branches:
+      - main
+      - stage
   
 jobs:
 
