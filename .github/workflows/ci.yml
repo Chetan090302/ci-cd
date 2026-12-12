@@ -5,6 +5,7 @@ on:
     branches:
       - main
       - stage
+      - feature1
   
 jobs:
 
