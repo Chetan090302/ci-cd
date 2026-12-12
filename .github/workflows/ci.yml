@@ -27,5 +27,3 @@ jobs:
 
       - name: Run Tests
         run: pytest -v
-
-# revert and rest commands testing 
