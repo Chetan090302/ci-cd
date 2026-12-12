@@ -5,10 +5,9 @@ on:
     branches:
       - main
       - stage
-      - feature1
-
+  
 jobs:
-
+#hello world chandu
   test:
 
     runs-on: ubuntu-latest
