@@ -2,7 +2,12 @@ name: Python CI/CD
 
 on:
   push:
-    branches: [main]
+    branches:
+      - main
+      - stage
+      - feature1
+  
+jobs:
 
 jobs:
   test:
