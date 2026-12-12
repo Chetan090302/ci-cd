@@ -27,3 +27,7 @@ jobs:
 
       - name: Run Tests
         run: pytest -v
+
+
+
+# Test the revert command 
